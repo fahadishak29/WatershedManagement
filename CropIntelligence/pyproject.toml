@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crop-intelligence"
+version = "1.0.0"
+description = "Agro-Hydrological Decision Support & Regional Crop Suitability Evaluation Engine"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "JalDrishti Watershed Intelligence Team" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Topic :: Scientific/Engineering :: Hydrology",
+]
+dependencies = [
+    "fastapi>=0.100.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "httpx>=0.24.0",
+    "uvicorn>=0.23.0",
+]
+
+[project.scripts]
+crop-intelligence = "crop_intelligence.cli:main"

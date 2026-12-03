@@ -1,0 +1,23 @@
+[
+  {
+    "crop_name": "Sugarcane (\u0c95\u0cac\u0ccd\u0cac\u0cc1)",
+    "critical_water_stress_threshold": 42.0,
+    "water_needed_mm": "1,800 - 2,500 mm/year",
+    "depletion_impact": "Severe groundwater depletion, aquifer drawdown, and water table collapse for downstream farmers.",
+    "alternative_suggestion": "Replace with Sorghum (Jowar) or Byadgi Chilli with precision drip systems."
+  },
+  {
+    "crop_name": "Paddy under Flood Irrigation (\u0cb8\u0cbe\u0c82\u0caa\u0ccd\u0cb0\u0ca6\u0cbe\u0caf\u0cbf\u0c95 \u0cad\u0ca4\u0ccd\u0ca4)",
+    "critical_water_stress_threshold": 45.0,
+    "water_needed_mm": "1,200 - 1,500 mm",
+    "depletion_impact": "Massive percolation and evaporative water loss under high water stress; rapid reservoir drying.",
+    "alternative_suggestion": "Switch to Pearl Millet (Bajra), Maize on raised beds, or pulses."
+  },
+  {
+    "crop_name": "Banana / Cavendish (\u0cac\u0cbe\u0cb3\u0cc6)",
+    "critical_water_stress_threshold": 48.0,
+    "water_needed_mm": "1,500 - 2,200 mm",
+    "depletion_impact": "Continuous high transpiration demands deplete farm ponds and shallow borewells rapidly.",
+    "alternative_suggestion": "Opt for Pomegranate, Guava, or Tur (Pigeonpea) with drip fertigation."
+  }
+]
