@@ -1,0 +1,18 @@
+{
+    "id": "g_mws.240575",
+    "mws_code": "4D4F2m3",
+    "device_id": "ESP32_SHIGGAON_NODE_01",
+    "rainfall_mm": 0.0,
+    "rainfall_mm_hr": 0.0,
+    "soil_moisture_pct": 73.1,
+    "water_level_cm": 24.9,
+    "turbidity_ntu": 0.0,
+    "air_temperature_c": 27.6,
+    "humidity_pct": 63.6,
+    "water_temperature_c": 25.8,
+    "ph": 7.98,
+    "flow_rate_lps": null,
+    "year": 2026,
+    "month": 11,
+    "timestamp": "2026-11-28T12:11:54.823891"
+}
