@@ -1,0 +1,154 @@
+{
+ "frame_base": {
+  "file": "stl/01_frame_base.stl",
+  "printable": true,
+  "tris": 9284,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 370.16,
+  "extent": [
+   180.0,
+   160.0,
+   150.0
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 899.0,
+  "horizontal_bridge_mm2": 899.0,
+  "kb": 453
+ },
+ "frame_arm": {
+  "file": "stl/02_frame_arm.stl",
+  "printable": true,
+  "tris": 1570,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 215.72,
+  "extent": [
+   156.0,
+   124.0,
+   36.2
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 1260.5,
+  "horizontal_bridge_mm2": 978.6,
+  "kb": 76
+ },
+ "funnel": {
+  "file": "stl/03_funnel.stl",
+  "printable": true,
+  "tris": 31306,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 78.34,
+  "extent": [
+   124.8,
+   124.8,
+   180.0
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 1.2,
+  "horizontal_bridge_mm2": 1.2,
+  "kb": 1528
+ },
+ "sensor_holder": {
+  "file": "stl/04_sensor_holder.stl",
+  "printable": true,
+  "tris": 1934,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 27.14,
+  "extent": [
+   102.0,
+   25.4,
+   57.8
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 823.9,
+  "horizontal_bridge_mm2": 823.9,
+  "kb": 94
+ },
+ "frame_onepiece": {
+  "file": "stl/alternative/ALT_frame_onepiece_SUPPORTS_REQUIRED.stl",
+  "printable": true,
+  "tris": 10308,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 590.33,
+  "extent": [
+   180.0,
+   160.0,
+   238.0
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 4555.9,
+  "horizontal_bridge_mm2": 4555.9,
+  "kb": 503
+ },
+ "reservoir_jar": {
+  "file": "stl/reference_not_for_printing/ref_reservoir_jar.stl",
+  "printable": false,
+  "tris": 1326,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 95.16,
+  "extent": [
+   105.0,
+   105.0,
+   110.0
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 0.0,
+  "horizontal_bridge_mm2": 0.0,
+  "kb": 64
+ },
+ "pcb_module": {
+  "file": "stl/reference_not_for_printing/ref_hc_sr04_module.stl",
+  "printable": false,
+  "tris": 934,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 6.52,
+  "extent": [
+   45.0,
+   20.0,
+   16.6
+  ],
+  "min_z": 137.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 499.0,
+  "horizontal_bridge_mm2": 499.0,
+  "kb": 45
+ },
+ "purchased_box": {
+  "file": "stl/reference_not_for_printing/ref_purchased_box.stl",
+  "printable": false,
+  "tris": 52,
+  "watertight": true,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "volume_cm3": 181.18,
+  "extent": [
+   206.0,
+   106.0,
+   66.0
+  ],
+  "min_z": 0.0,
+  "fits_bed": true,
+  "overhang_gt45_mm2": 0.0,
+  "horizontal_bridge_mm2": 0.0,
+  "kb": 2
+ }
+}

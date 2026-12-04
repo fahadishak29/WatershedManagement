@@ -1,0 +1,608 @@
+{
+ "stl": {
+  "files": {
+   "frame_base": {
+    "file": "stl/01_frame_base.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "frame_arm": {
+    "file": "stl/02_frame_arm.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "funnel": {
+    "file": "stl/03_funnel.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "sensor_holder": {
+    "file": "stl/04_sensor_holder.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "frame_onepiece": {
+    "file": "stl/alternative/ALT_frame_onepiece_SUPPORTS_REQUIRED.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "reservoir_jar": {
+    "file": "stl/reference_not_for_printing/ref_reservoir_jar.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "pcb_module": {
+    "file": "stl/reference_not_for_printing/ref_hc_sr04_module.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   },
+   "purchased_box": {
+    "file": "stl/reference_not_for_printing/ref_purchased_box.stl",
+    "watertight": true,
+    "bad_edges": 0,
+    "fits_bed": true
+   }
+  },
+  "all_ok": true,
+  "failed": []
+ },
+ "audit": {
+  "frame_base": {
+   "planes": 95,
+   "exact_coincident": 42,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "frame_arm": {
+   "planes": 119,
+   "exact_coincident": 51,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "funnel": {
+   "planes": 18,
+   "exact_coincident": 4,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "sensor_holder": {
+   "planes": 100,
+   "exact_coincident": 50,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "frame_onepiece": {
+   "planes": 142,
+   "exact_coincident": 68,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "reservoir_jar": {
+   "planes": 4,
+   "exact_coincident": 0,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "pcb_module": {
+   "planes": 16,
+   "exact_coincident": 2,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  },
+  "purchased_box": {
+   "planes": 12,
+   "exact_coincident": 0,
+   "near_coincident_lt_1e4": 0,
+   "thin_features_lt_0p05": 0
+  }
+ },
+ "rain": {
+  "formula": "Rainfall_mm = (A_r / A_f) * delta_h",
+  "A_f_mm2": 11309.7,
+  "A_r_mm2": 8011.8,
+  "rain_per_mm_level": 0.7084,
+  "level_per_mm_rain": 1.4116,
+  "rain_per_sensor_3mm_mm": 2.13,
+  "volume_per_mm_rain_mL": 11.31,
+  "rain_at_500mL_mm": 44.21,
+  "level_at_500mL_mm": 62.41,
+  "rain_for_100mL_mm": 8.842,
+  "level_rise_for_100mL_mm": 12.482,
+  "self_check_100mL_rain_from_formula_mm": 8.842,
+  "by_detent": [
+   {
+    "k": 0,
+    "z_face": 137.0,
+    "d_empty": 125.0,
+    "max_usable_level_mm": 75.0,
+    "max_rain_mm": 53.1,
+    "max_volume_mL": 601
+   },
+   {
+    "k": 1,
+    "z_face": 142.0,
+    "d_empty": 130.0,
+    "max_usable_level_mm": 80.0,
+    "max_rain_mm": 56.7,
+    "max_volume_mL": 641
+   },
+   {
+    "k": 2,
+    "z_face": 147.0,
+    "d_empty": 135.0,
+    "max_usable_level_mm": 85.0,
+    "max_rain_mm": 60.2,
+    "max_volume_mL": 681
+   },
+   {
+    "k": 3,
+    "z_face": 152.0,
+    "d_empty": 140.0,
+    "max_usable_level_mm": 90.0,
+    "max_rain_mm": 63.8,
+    "max_volume_mL": 721
+   },
+   {
+    "k": 4,
+    "z_face": 157.0,
+    "d_empty": 145.0,
+    "max_usable_level_mm": 95.0,
+    "max_rain_mm": 67.3,
+    "max_volume_mL": 761
+   },
+   {
+    "k": 5,
+    "z_face": 162.0,
+    "d_empty": 150.0,
+    "max_usable_level_mm": 100.0,
+    "max_rain_mm": 70.8,
+    "max_volume_mL": 801
+   }
+  ]
+ },
+ "snap": {
+  "assumptions": "E = 2000 MPa (printed PETG along layers), friction mu = 0.4, tongues modelled as end-loaded cantilevers; indicative only",
+  "frame_joint_tenon_hooks": {
+   "strain_pct": 0.53,
+   "deflection_force_N": 7.08,
+   "insertion_force_N": 4.9,
+   "withdrawal_force_N": 16.5,
+   "both_tongues_insertion_N": 9.8,
+   "lead_in_angle_deg": 12.7,
+   "retention_face_deg": 45
+  },
+  "pcb_retaining_lips": {
+   "strain_pct": 0.93,
+   "deflection_force_N": 6.46,
+   "insertion_force_N": 6.2,
+   "withdrawal_force_N": "self-locking",
+   "two_tongues_insertion_N": 12.4,
+   "lip_engagement_over_pcb_mm": 0.7,
+   "removal": "push the two tongues outward (fingernail) and lift; the -Y side is rigid and the board tilts out from under it"
+  },
+  "sensor_detent_pawl": {
+   "strain_pct": 0.62,
+   "deflection_force_N": 7.0,
+   "insertion_force_N": 7.9,
+   "withdrawal_force_N": 7.9,
+   "flank_angle_from_bar_face_deg": 26.6
+  },
+  "tenon_geometry": {
+   "window_height_mm": 7.7,
+   "hook_height_z_mm": 6.9,
+   "window_play_z_mm": 0.8,
+   "deflection_space_mm": 2.0,
+   "hook_height_mm": 0.9,
+   "wall_at_window_mm": 4.85
+  },
+  "friction_fits": {
+   "funnel_spout_crush_per_side_mm": 0.1,
+   "seat_grip_ribs_interference_mm": 0.3,
+   "tenon_collar_interference_per_side_mm": 0.1
+  }
+ },
+ "box": {
+  "box_inside": [
+   200.0,
+   100.0,
+   60.0
+  ],
+  "end_gap_each_mm": 17.5,
+  "side_gap_each_mm": 22.5,
+  "headroom_above_breadboard_mm": 47.5,
+  "headroom_above_esp32_mm": 34.5,
+  "min_recommended_inside_mm": [
+   195,
+   75,
+   52
+  ],
+  "esp_usb_end_clearance_mm": 17.5
+ },
+ "stability": {
+  "assumptions": "PETG 1.27 g/cm3, effective solid fraction 0.50; jar 120 g assumed; water 500 g; wind: Cd 1.3, A 0.0155 m2, centre of pressure 250 mm (order of magnitude only)",
+  "mass_g": {
+   "frame_base": 235.1,
+   "frame_arm": 137.0,
+   "funnel": 49.7,
+   "sensor_holder": 17.2,
+   "reservoir_jar": 120.0,
+   "hc_sr04_cable": 15.0
+  },
+  "total_empty_g": 574,
+  "total_with_500mL_g": 1074,
+  "cog_empty_mm": [
+   -4.1,
+   -0.0,
+   104.8
+  ],
+  "cog_full_mm": [
+   6.2,
+   -0.0,
+   76.1
+  ],
+  "overturn_wind_ms_empty": {
+   "towards_front": 13.2,
+   "towards_rear": 12.7,
+   "sideways": 12.2
+  },
+  "overturn_wind_ms_full": {
+   "towards_front": 17.1,
+   "sideways": 16.7
+  }
+ },
+ "support": {
+  "frame_onepiece": {
+   "support_air_volume_cm3": 841.0
+  },
+  "frame_base": {
+   "support_air_volume_cm3": 33.0
+  }
+ },
+ "beam": {
+  "k0": {
+   "z_face": 137.0,
+   "d_empty": 125.0,
+   "a10": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 19.3,
+    "stream_hits_union": 278,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a15": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 7.9,
+    "stream_hits_union": 845,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a20": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 43,
+    "stream_gap_lens": -3.5,
+    "stream_hits_union": 1156,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   }
+  },
+  "k1": {
+   "z_face": 142.0,
+   "d_empty": 130.0,
+   "a10": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 17.7,
+    "stream_hits_union": 366,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a15": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 5.6,
+    "stream_hits_union": 939,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a20": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 107,
+    "stream_gap_lens": -4.4,
+    "stream_hits_union": 1252,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": 126.0,
+    "wall_touch_pct_of_range": 7
+   }
+  },
+  "k2": {
+   "z_face": 147.0,
+   "d_empty": 135.0,
+   "a10": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 16.9,
+    "stream_hits_union": 429,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a15": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 5.2,
+    "stream_hits_union": 1002,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a20": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 164,
+    "stream_gap_lens": -4.4,
+    "stream_hits_union": 1316,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": 126.0,
+    "wall_touch_pct_of_range": 12
+   }
+  },
+  "k3": {
+   "z_face": 152.0,
+   "d_empty": 140.0,
+   "a10": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 16.1,
+    "stream_hits_union": 524,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a15": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 3.8,
+    "stream_hits_union": 1098,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a20": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 260,
+    "stream_gap_lens": -4.4,
+    "stream_hits_union": 1412,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": 126.0,
+    "wall_touch_pct_of_range": 17
+   }
+  },
+  "k4": {
+   "z_face": 157.0,
+   "d_empty": 145.0,
+   "a10": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 15.3,
+    "stream_hits_union": 587,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a15": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 1.8,
+    "stream_hits_union": 1162,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a20": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 324,
+    "stream_gap_lens": -4.4,
+    "stream_hits_union": 1476,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": 126.0,
+    "wall_touch_pct_of_range": 21
+   }
+  },
+  "k5": {
+   "z_face": 162.0,
+   "d_empty": 150.0,
+   "a10": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 14.9,
+    "stream_hits_union": 681,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a15": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 0,
+    "stream_gap_lens": 0.4,
+    "stream_hits_union": 1256,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": null,
+    "wall_touch_pct_of_range": 0
+   },
+   "a20": {
+    "printed_part_hits": {
+     "frame_base": 0,
+     "frame_arm": 0,
+     "funnel": 0
+    },
+    "stream_hits_lens": 419,
+    "stream_gap_lens": -4.4,
+    "stream_hits_union": 1571,
+    "stream_gap_union": -4.4,
+    "wall_touch_depth": 126.0,
+    "wall_touch_pct_of_range": 25
+   }
+  }
+ },
+ "removal": {
+  "k0": {
+   "steps": 52,
+   "colliding_steps": 0,
+   "first_collision": null
+  },
+  "k3": {
+   "steps": 52,
+   "colliding_steps": 0,
+   "first_collision": null
+  },
+  "k5": {
+   "steps": 52,
+   "colliding_steps": 0,
+   "first_collision": null
+  },
+  "clearances_mm": {
+   "rim_after_lift_z": 130.0,
+   "lowest_sensor_face_z": 137.0,
+   "clearance_rim_to_lowest_transducer_face": 7.0,
+   "drain_tip_z": 140.0,
+   "clearance_rim_to_drain_tip": 10.0,
+   "seat_height": 10.0,
+   "jar_seat_radial_gap": 0.5,
+   "jar_lift_needed": 11.0
+  }
+ },
+ "interference": {
+  "frame_base|frame_arm": 6.65,
+  "frame_base|funnel": 0.0,
+  "frame_base|sensor_holder": 0.0,
+  "frame_base|reservoir_jar": 14.15,
+  "frame_base|pcb_module": 0.0,
+  "frame_arm|funnel": 9.43,
+  "frame_arm|sensor_holder": 0.0,
+  "frame_arm|reservoir_jar": 0.0,
+  "frame_arm|pcb_module": 0.0,
+  "funnel|sensor_holder": 0.0,
+  "funnel|pcb_module": 0.0,
+  "sensor_holder|pcb_module": 0.0,
+  "pcb_lip_engagement_mm": 0.7
+ },
+ "volumes": {
+  "frame_base": {
+   "mesh_cm3": 370.16,
+   "analytic_cm3": 371.46,
+   "diff_pct": -0.35,
+   "step": 0.9
+  },
+  "frame_arm": {
+   "mesh_cm3": 215.72,
+   "analytic_cm3": 217.58,
+   "diff_pct": -0.86,
+   "step": 0.49
+  },
+  "funnel": {
+   "mesh_cm3": 78.34,
+   "analytic_cm3": 78.54,
+   "diff_pct": -0.26,
+   "step": 0.78
+  },
+  "sensor_holder": {
+   "mesh_cm3": 27.14,
+   "analytic_cm3": 26.94,
+   "diff_pct": 0.73,
+   "step": 0.29
+  },
+  "frame_onepiece": {
+   "mesh_cm3": 590.33,
+   "analytic_cm3": 605.75,
+   "diff_pct": -2.61,
+   "step": 1.05
+  },
+  "reservoir_jar": {
+   "mesh_cm3": 95.16,
+   "analytic_cm3": 94.72,
+   "diff_pct": 0.46,
+   "step": 0.59
+  }
+ }
+}
