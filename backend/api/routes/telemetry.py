@@ -31,6 +31,11 @@ def get_latest_telemetry(
 
     latest = engine.get_latest(watershed_id=target_id, device_id=device_id)
     if latest is None:
+        if device_id is not None:
+            raise HTTPException(
+                status_code=404,
+                detail=f"No telemetry found for device '{device_id}'."
+            )
         from .iot import _generate_calibrated_simulation
         actual_id = target_id or "g_mws.240575"
         actual_code = gis.get_id_to_mws_map().get(actual_id, "4D4F2m3")

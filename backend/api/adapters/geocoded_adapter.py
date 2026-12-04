@@ -17,11 +17,15 @@ class GeoCodedAdapter:
     Provides direct execution of authoritative Geo-Coded pipeline for image analysis.
     """
     def __init__(self, geo_dir: Optional[Path] = None):
+        base_dir = next(p for p in Path(__file__).resolve().parents if (p / 'frontend').exists() or (p / '.git').exists())  # repo root
+        self.base_dir = base_dir
         if geo_dir is None:
-            base_dir = next(p for p in Path(__file__).resolve().parents if (p / 'frontend').exists() or (p / '.git').exists())  # repo root
-            geo_dir = base_dir / "geo_coded" / "GEO_CODED_IMAGES"
+            candidates = [
+                base_dir / "SHIGGAON_GIS_FINAL" / "10_GEO_CODED_IMAGES",
+                base_dir / "geo_coded" / "GEO_CODED_IMAGES",
+            ]
+            geo_dir = next((p for p in candidates if p.exists()), candidates[0])
         self.geo_dir = Path(geo_dir).resolve()
-        self.base_dir = self.geo_dir.parents[1]  # repo root
 
         # Candidate paths for master validated outputs
         self.candidate_paths = [
@@ -127,16 +131,17 @@ class GeoCodedAdapter:
 
     def _ensure_pipeline_imported(self):
         geo_str = str(self.geo_dir)
-        if geo_str not in sys.path:
-            sys.path.insert(0, geo_str)
+        if geo_str in sys.path:
+            sys.path.remove(geo_str)
+        sys.path.insert(0, geo_str)
 
     def get_pipeline_analyzer(self):
         if self._analyzer is None:
+            self._ensure_pipeline_imported()
             try:
-                from geo_coded.GEO_CODED_IMAGES.src.geo_lulc_analyzer import GeoLULCAnalyzer
-            except ImportError:
-                self._ensure_pipeline_imported()
                 from src.geo_lulc_analyzer import GeoLULCAnalyzer
+            except ImportError:
+                from geo_coded.GEO_CODED_IMAGES.src.geo_lulc_analyzer import GeoLULCAnalyzer
             self._analyzer = GeoLULCAnalyzer()
         return self._analyzer
 
@@ -145,11 +150,11 @@ class GeoCodedAdapter:
         Runs a single image through the authoritative Geo-Coded pipeline without
         altering core algorithms. Adds the resulting EvidenceItem to memory.
         """
+        self._ensure_pipeline_imported()
         try:
-            from geo_coded.GEO_CODED_IMAGES.src.image_analyzer import analyze_image
-        except ImportError:
-            self._ensure_pipeline_imported()
             from src.image_analyzer import analyze_image
+        except ImportError:
+            from geo_coded.GEO_CODED_IMAGES.src.image_analyzer import analyze_image
 
         analyzer = self.get_pipeline_analyzer()
         result = analyze_image(Path(image_path), analyzer, id_ledger=id_ledger)
@@ -207,15 +212,15 @@ class GeoCodedAdapter:
         """
         self._ensure_pipeline_imported()
         try:
-            from geo_coded.GEO_CODED_IMAGES.src.image_analyzer import analyze_image
-            from geo_coded.GEO_CODED_IMAGES.src.image_id_ledger import ImageIdLedger
-            from geo_coded.GEO_CODED_IMAGES.src import config, io_writer, teammate_metadata_writer
-            from geo_coded.GEO_CODED_IMAGES.src.schema import GeoCodedResult
-        except ImportError:
             from src.image_analyzer import analyze_image
             from src.image_id_ledger import ImageIdLedger
             from src import config, io_writer, teammate_metadata_writer
             from src.schema import GeoCodedResult
+        except ImportError:
+            from geo_coded.GEO_CODED_IMAGES.src.image_analyzer import analyze_image
+            from geo_coded.GEO_CODED_IMAGES.src.image_id_ledger import ImageIdLedger
+            from geo_coded.GEO_CODED_IMAGES.src import config, io_writer, teammate_metadata_writer
+            from geo_coded.GEO_CODED_IMAGES.src.schema import GeoCodedResult
 
         analyzer = self.get_pipeline_analyzer()
         ledger = ImageIdLedger(config.IMAGE_ID_LEDGER_PATH)

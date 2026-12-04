@@ -29,21 +29,16 @@ from .models import MicroWatershed, RiskHistory, Intervention, Alert
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_GPKG = (
-    BASE_DIR
-    / "gis"
-    / "SHIGGAON_GIS_FINAL"
-    / "03_MICRO_WATERSHEDS"
-    / "Shiggaon_Model2_GIS_Integration_66_SPATIAL_FINAL.gpkg"
-)
+def _resolve_gpkg(filename: str) -> Path:
+    candidates = [
+        BASE_DIR / "SHIGGAON_GIS_FINAL" / "03_MICRO_WATERSHEDS" / filename,
+        BASE_DIR / "gis" / "SHIGGAON_GIS_FINAL" / "03_MICRO_WATERSHEDS" / filename,
+    ]
+    return next((p for p in candidates if p.exists()), candidates[0])
 
-FALLBACK_GPKG = (
-    BASE_DIR
-    / "gis"
-    / "SHIGGAON_GIS_FINAL"
-    / "03_MICRO_WATERSHEDS"
-    / "Shiggaon_MWS_Master_66.gpkg"
-)
+
+DEFAULT_GPKG = _resolve_gpkg("Shiggaon_Model2_GIS_Integration_66_SPATIAL_FINAL.gpkg")
+FALLBACK_GPKG = _resolve_gpkg("Shiggaon_MWS_Master_66.gpkg")
 
 
 def to_multipolygon_wkt(geometry) -> Optional[WKTElement]:
